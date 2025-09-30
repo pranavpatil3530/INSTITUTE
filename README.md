@@ -17,10 +17,10 @@
 🚀 Setup Instructions
 To run the project locally:
 
-git clone <your-repo-link>
-cd project
-npm install
-npm run dev
+1. git clone <[your-repo-link](https://github.com/pranavpatil3530/INSTITUTE.git)>
+2. cd project
+3. npm install
+4. npm run dev
 
 📝 Notes
 1. I learned how to split the page into React components so it’s easier to manage.
